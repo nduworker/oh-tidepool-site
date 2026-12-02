@@ -1,7 +1,47 @@
 {
-  "expires_at": "2026-12-03T04:49:00Z",
-  "generated_at": "2026-12-01T22:49:00Z",
+  "expires_at": "2026-12-03T12:01:14Z",
+  "generated_at": "2026-12-02T06:01:14Z",
   "local_news": [
+    {
+      "affected_location_ids": [
+        "ocean-beach-pier-reefs"
+      ],
+      "expires_at": "2026-12-03T12:01:14Z",
+      "headline": "One San Diego pier crumbles as another reopens after powerful Thanksgiving waves",
+      "id": "sha256:d0a2b0f91615471b237bfcca16ec362e39ad2e3d057b3359f06170e79bfba318",
+      "kind": "coastal",
+      "match_field": "site_alias",
+      "matched_places": [],
+      "observed_at": "2026-12-02T05:58:56Z",
+      "source_name": "NBC 7 San Diego",
+      "source_published_at": "2026-11-28T22:54:04Z",
+      "source_url": "https://www.nbcsandiego.com/news/local/ocean-beach-pier-damaged-more-as-imperial-beach-pier-reopens-after-king-tides/4107251/",
+      "stretch_ids": []
+    },
+    {
+      "affected_location_ids": [
+        "childrens-pool-casa-beach",
+        "hospital-point",
+        "la-jolla-cove",
+        "shell-beach-seal-rock",
+        "windansea-reef"
+      ],
+      "expires_at": "2026-12-03T12:01:14Z",
+      "headline": "La Jolla Water Quality Today: Is the Ocean Clean? | SideGuy",
+      "id": "sha256:ace5049c6f6d6f86afa013d662602099b2f7a51af825ab56408e104b01c69dee",
+      "kind": "water_quality",
+      "match_field": "place",
+      "matched_places": [
+        "La Jolla"
+      ],
+      "observed_at": "2026-12-02T05:58:56Z",
+      "source_name": "www.sideguysolutions.com",
+      "source_published_at": "2026-12-02T02:57:00Z",
+      "source_url": "https://www.sideguysolutions.com/ocean-water-quality-today-la-jolla.html",
+      "stretch_ids": [
+        "la-jolla"
+      ]
+    },
     {
       "affected_location_ids": [
         "ocean-beach-pier-reefs",
@@ -9,13 +49,13 @@
       ],
       "expires_at": "2026-12-02T21:08:55Z",
       "headline": "Ocean Beach's Dog Beach reopened after water quality improves",
-      "id": "sha256:a7c37e6c15fbc4c80e3512eeefface40ad2b0b0c00cd6e21078a6fc4a34a15f2",
+      "id": "sha256:882f3b00d77806497ef1ce80e0cae5a548b76f4595cba093aaff55de73527c46",
       "kind": "water_quality",
       "match_field": "place",
       "matched_places": [
         "Sunset Cliffs"
       ],
-      "observed_at": "2026-12-01T07:55:58Z",
+      "observed_at": "2026-12-02T05:58:56Z",
       "source_name": "NBC 7 San Diego",
       "source_published_at": "2026-11-30T21:08:55Z",
       "source_url": "https://www.nbcsandiego.com/news/local/county-environmental-health-opens-dog-beach-ahead-this-weeks-rain/4107916/",
@@ -25,18 +65,38 @@
     },
     {
       "affected_location_ids": [
-        "ocean-beach-pier-reefs"
+        "swamis-reef"
       ],
-      "expires_at": "2026-12-03T04:49:00Z",
-      "headline": "One San Diego pier crumbles as another reopens after powerful Thanksgiving waves",
-      "id": "sha256:a4dc238ee7367cf05be546480b5bc73eb61ff65f244235439b29f3baf70079d7",
+      "expires_at": "2026-12-03T12:01:14Z",
+      "headline": "Encinitas closes access points at Beacon’s, Grandview beaches | The Coast News Group",
+      "id": "sha256:83eb655a9c62e06b67b1ddca9fdc6c16c65392b2fa8df0adb889afcfd61f0203",
       "kind": "coastal",
+      "match_field": "place",
+      "matched_places": [
+        "Cardiff"
+      ],
+      "observed_at": "2026-12-02T05:58:56Z",
+      "source_name": "The Coast News Group",
+      "source_published_at": "2026-12-01T00:06:17Z",
+      "source_url": "https://thecoastnews.com/encinitas-closes-access-points-at-beacons-grandview-beaches/",
+      "stretch_ids": [
+        "swamis"
+      ]
+    },
+    {
+      "affected_location_ids": [
+        "swamis-reef"
+      ],
+      "expires_at": "2026-12-03T12:01:14Z",
+      "headline": "Swami's Surf Report & Forecast · Lineup Report",
+      "id": "sha256:6118c899dcda213ec6cf27337b06cf9120c6bd9fde85d525eeff31dc74a5209b",
+      "kind": "water_quality",
       "match_field": "site_alias",
       "matched_places": [],
-      "observed_at": "2026-12-01T02:33:04Z",
-      "source_name": "NBC 7 San Diego",
-      "source_published_at": "2026-11-28T22:54:04Z",
-      "source_url": "https://www.nbcsandiego.com/news/local/ocean-beach-pier-damaged-more-as-imperial-beach-pier-reopens-after-king-tides/4107251/",
+      "observed_at": "2026-12-02T05:58:56Z",
+      "source_name": "Lineup Report",
+      "source_published_at": "2026-12-02T05:44:53Z",
+      "source_url": "https://lineupreport.com/spot/swamis",
       "stretch_ids": []
     },
     {
@@ -57,33 +117,9 @@
     },
     {
       "affected_location_ids": [
-        "childrens-pool-casa-beach",
-        "hospital-point",
-        "la-jolla-cove",
-        "shell-beach-seal-rock",
-        "windansea-reef"
-      ],
-      "expires_at": "2026-12-02T21:03:00Z",
-      "headline": "La Jolla Water Quality Today: Is the Ocean Clean? | SideGuy",
-      "id": "sha256:67eeb2b719fc50881b43a184140d05f0b31e3a066a5ec2aa40837084ab5b1fef",
-      "kind": "water_quality",
-      "match_field": "place",
-      "matched_places": [
-        "La Jolla"
-      ],
-      "observed_at": "2026-12-01T02:33:04Z",
-      "source_name": "www.sideguysolutions.com",
-      "source_published_at": "2026-11-30T21:03:00Z",
-      "source_url": "https://www.sideguysolutions.com/ocean-water-quality-today-la-jolla.html",
-      "stretch_ids": [
-        "la-jolla"
-      ]
-    },
-    {
-      "affected_location_ids": [
         "carpinteria-reef"
       ],
-      "expires_at": "2026-12-03T04:49:00Z",
+      "expires_at": "2026-12-03T12:01:14Z",
       "headline": "Is Carpinteria SB open right now?",
       "id": "sha256:18233da4e16ea1f10936fe8dd4c3f1c21d7bbe28ca94f129a3bebb3f1d8066f6",
       "kind": "coastal",
@@ -94,26 +130,6 @@
       "source_published_at": "2026-11-30T20:01:03Z",
       "source_url": "https://parkstatus.today/park/carpinteria-sb/",
       "stretch_ids": []
-    },
-    {
-      "affected_location_ids": [
-        "carpinteria-reef"
-      ],
-      "expires_at": "2026-12-02T03:32:25Z",
-      "headline": "Evacuation Warning Issued for Coastal Areas of Montecito, Summerland, and Carpinteria Due to Potential Coastal Flooding",
-      "id": "sha256:6f695d20f0a5c315b7bbc1409e154286ac17cff8f30092359b12d13a6df0de1b",
-      "kind": "coastal",
-      "match_field": "place",
-      "matched_places": [
-        "Carpinteria"
-      ],
-      "observed_at": "2026-11-28T00:43:24Z",
-      "source_name": "The Santa Barbara Independent",
-      "source_published_at": "2026-11-25T03:32:25Z",
-      "source_url": "https://www.independent.com/2026/11/24/evacuation-warning-issued-for-coastal-areas-of-montecito-summerland-and-carpinteria-due-to-potential-coastal-flooding/",
-      "stretch_ids": [
-        "carpinteria-reef"
-      ]
     },
     {
       "affected_location_ids": [
@@ -138,17 +154,17 @@
         "la-jolla-cove"
       ],
       "category": "water_quality",
-      "expires_at": "2026-12-03T04:49:00Z",
+      "expires_at": "2026-12-03T12:01:14Z",
       "headline": "Water-quality warning",
       "id": "sha256:0b96b4055da20c12f2b5b02447d637ab1b5dbb7623fdf961e1c129ace1f7e947",
       "impact": "official_caution",
-      "observed_at": "2026-12-01T22:49:00Z",
+      "observed_at": "2026-12-02T06:01:14Z",
       "official_guidance": "Bacteria levels exceed state health standards. Avoid contact with the water in the posted area.",
       "official_status": "warning",
-      "published_at": "2026-12-01T22:49:00Z",
+      "published_at": "2026-12-02T06:01:14Z",
       "source": {
         "publisher": "County of San Diego",
-        "retrieved_at": "2026-12-01T22:49:00Z",
+        "retrieved_at": "2026-12-02T06:01:14Z",
         "url": "https://cosdapps.sandiegocounty.gov/sdbeachinfo/"
       },
       "status": "active",
@@ -162,22 +178,22 @@
         "white-point"
       ],
       "category": "weather",
-      "expires_at": "2026-12-03T04:49:00Z",
+      "expires_at": "2026-12-03T06:00:00Z",
       "headline": "High Surf Advisory",
       "id": "sha256:1060ed37a9e8d0e3d99589f8769a10159c48458a1e766886001b5bce889c3a5c",
       "impact": "official_caution",
-      "observed_at": "2026-12-01T16:27:00Z",
+      "observed_at": "2026-12-02T03:48:00Z",
       "official_guidance": "Remain out of the water due to dangerous surf conditions, or stay near occupied lifeguard towers. Rock jetties can be deadly in such conditions, stay off the rocks.",
       "official_status": "advisory",
-      "onset_at": "2026-12-01T16:27:00Z",
-      "published_at": "2026-12-01T16:27:00Z",
+      "onset_at": "2026-12-02T03:48:00Z",
+      "published_at": "2026-12-02T03:48:00Z",
       "source": {
         "publisher": "National Weather Service",
-        "retrieved_at": "2026-12-01T22:49:00Z",
+        "retrieved_at": "2026-12-02T06:01:14Z",
         "url": "https://forecast.weather.gov/showsigwx.php?warnzone=CAZ362&warncounty=CAC037"
       },
       "status": "active",
-      "summary": "High Surf Advisory issued December 1 at 8:27AM PST until December 2 at 10:00PM PST by NWS Los Angeles/Oxnard CA",
+      "summary": "High Surf Advisory issued December 1 at 7:48PM PST until December 2 at 10:00PM PST by NWS Los Angeles/Oxnard CA",
       "verification": "official"
     },
     {
@@ -186,7 +202,7 @@
         "white-point"
       ],
       "category": "water_quality",
-      "expires_at": "2026-12-03T04:49:00Z",
+      "expires_at": "2026-12-03T12:01:14Z",
       "headline": "Water-quality advisory",
       "id": "sha256:2a1fcac4cb2ecbb858d12edb6b5ed58a677bc4cf69e274dfcca5248d7bc0b562",
       "impact": "official_caution",
@@ -196,7 +212,7 @@
       "published_at": "2026-11-30T12:00:00Z",
       "source": {
         "publisher": "Los Angeles County Department of Public Health",
-        "retrieved_at": "2026-12-01T22:49:00Z",
+        "retrieved_at": "2026-12-02T06:01:14Z",
         "url": "https://publichealth.lacounty.gov/phcommon/public/media/mediapubhpdetail.cfm?prid=5502"
       },
       "status": "active",
@@ -208,17 +224,17 @@
         "childrens-pool-casa-beach"
       ],
       "category": "water_quality",
-      "expires_at": "2026-12-03T04:49:00Z",
+      "expires_at": "2026-12-03T12:01:14Z",
       "headline": "Water-quality warning",
       "id": "sha256:2da43dc8529719b028c503b7ec46259cfd892e8b089ed23a5b10131e006c65ed",
       "impact": "official_caution",
-      "observed_at": "2026-12-01T22:49:00Z",
+      "observed_at": "2026-12-02T06:01:14Z",
       "official_guidance": "Bacteria levels exceed state health standards. Avoid contact with the water in the posted area.",
       "official_status": "warning",
-      "published_at": "2026-12-01T22:49:00Z",
+      "published_at": "2026-12-02T06:01:14Z",
       "source": {
         "publisher": "County of San Diego",
-        "retrieved_at": "2026-12-01T22:49:00Z",
+        "retrieved_at": "2026-12-02T06:01:14Z",
         "url": "https://cosdapps.sandiegocounty.gov/sdbeachinfo/"
       },
       "status": "active",
@@ -232,22 +248,22 @@
         "coal-oil-point"
       ],
       "category": "weather",
-      "expires_at": "2026-12-03T04:49:00Z",
+      "expires_at": "2026-12-03T06:00:00Z",
       "headline": "Beach Hazards Statement",
       "id": "sha256:2faadf091976d0fb53dfa9c73e2d40584c0239ff642297fb3cf9ef0753b86b19",
       "impact": "official_caution",
-      "observed_at": "2026-12-01T16:27:00Z",
+      "observed_at": "2026-12-02T03:48:00Z",
       "official_guidance": "Remain out of the water due to hazardous swimming conditions, or stay near occupied lifeguard towers. Rock jetties can be deadly in such conditions, stay off the rocks.",
       "official_status": "statement",
-      "onset_at": "2026-12-01T16:27:00Z",
-      "published_at": "2026-12-01T16:27:00Z",
+      "onset_at": "2026-12-02T03:48:00Z",
+      "published_at": "2026-12-02T03:48:00Z",
       "source": {
         "publisher": "National Weather Service",
-        "retrieved_at": "2026-12-01T22:49:00Z",
+        "retrieved_at": "2026-12-02T06:01:14Z",
         "url": "https://forecast.weather.gov/showsigwx.php?warnzone=CAZ350&warncounty=CAC083"
       },
       "status": "active",
-      "summary": "Beach Hazards Statement issued December 1 at 8:27AM PST until December 2 at 10:00PM PST by NWS Los Angeles/Oxnard CA",
+      "summary": "Beach Hazards Statement issued December 1 at 7:48PM PST until December 2 at 10:00PM PST by NWS Los Angeles/Oxnard CA",
       "verification": "official"
     },
     {
@@ -255,17 +271,17 @@
         "ocean-beach-pier-reefs"
       ],
       "category": "water_quality",
-      "expires_at": "2026-12-03T04:49:00Z",
+      "expires_at": "2026-12-03T12:01:14Z",
       "headline": "Water-quality warning",
       "id": "sha256:4485d8b8dd0bfdf95348884c806c274e2b634d7b20c3907a7ed5b88fe2d0ab82",
       "impact": "official_caution",
-      "observed_at": "2026-12-01T22:49:00Z",
+      "observed_at": "2026-12-02T06:01:14Z",
       "official_guidance": "Bacteria levels exceed state health standards. Avoid contact with the water in the posted area.",
       "official_status": "warning",
-      "published_at": "2026-12-01T22:49:00Z",
+      "published_at": "2026-12-02T06:01:14Z",
       "source": {
         "publisher": "County of San Diego",
-        "retrieved_at": "2026-12-01T22:49:00Z",
+        "retrieved_at": "2026-12-02T06:01:14Z",
         "url": "https://cosdapps.sandiegocounty.gov/sdbeachinfo/"
       },
       "status": "active",
@@ -277,21 +293,48 @@
         "childrens-pool-casa-beach"
       ],
       "category": "water_quality",
-      "expires_at": "2026-12-03T04:49:00Z",
+      "expires_at": "2026-12-03T12:01:14Z",
       "headline": "Water-quality warning",
       "id": "sha256:854dca295a9679fe75c49f0f1771c1fa5b70e985c55e65f4286fc966d81801c7",
       "impact": "official_caution",
-      "observed_at": "2026-12-01T22:49:00Z",
+      "observed_at": "2026-12-02T06:01:14Z",
       "official_guidance": "Bacteria levels exceed state health standards. Avoid contact with the water in the posted area.",
       "official_status": "warning",
-      "published_at": "2026-12-01T22:49:00Z",
+      "published_at": "2026-12-02T06:01:14Z",
       "source": {
         "publisher": "County of San Diego",
-        "retrieved_at": "2026-12-01T22:49:00Z",
+        "retrieved_at": "2026-12-02T06:01:14Z",
         "url": "https://cosdapps.sandiegocounty.gov/sdbeachinfo/"
       },
       "status": "active",
       "summary": "The County of San Diego's beach map shows a warning posted at this beach.",
+      "verification": "official"
+    },
+    {
+      "affected_area": "Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands; Outer waters from Santa Cruz Island to San Clemente Island to 60 NM offshore including San Nicolas and Santa Barbara Islands",
+      "affected_location_ids": [
+        "leo-carrillo",
+        "pelican-point-crystal-cove",
+        "rockpile-beach",
+        "white-point"
+      ],
+      "category": "weather",
+      "expires_at": "2026-12-02T07:30:00Z",
+      "headline": "Special Marine Warning",
+      "id": "sha256:96973b72d7db3f2318d8c487c7433cb6b2874e3964aa05fee4b428a46df68d20",
+      "impact": "official_restriction",
+      "observed_at": "2026-12-02T05:26:00Z",
+      "official_guidance": "Boaters should seek safe harbor immediately until these storms pass. Wind gusts 34 knots or greater, high waves, dangerous lightning, and heavy rain are possible with these storms.",
+      "official_status": "warning",
+      "onset_at": "2026-12-02T05:26:00Z",
+      "published_at": "2026-12-02T05:26:00Z",
+      "source": {
+        "publisher": "National Weather Service",
+        "retrieved_at": "2026-12-02T06:01:14Z",
+        "url": "https://forecast.weather.gov/showsigwx.php?warnzone=PZZ655&warncounty=PZC655"
+      },
+      "status": "active",
+      "summary": "Special Marine Warning issued December 1 at 9:26PM PST until December 1 at 11:30PM PST by NWS Los Angeles/Oxnard CA",
       "verification": "official"
     },
     {
@@ -313,84 +356,22 @@
         "windansea-reef"
       ],
       "category": "weather",
-      "expires_at": "2026-12-03T04:49:00Z",
+      "expires_at": "2026-12-03T06:00:00Z",
       "headline": "High Surf Advisory",
       "id": "sha256:a9484721cc87a9893922fdaac17a2a6915c6f1855a7e4aabedef851968284ef8",
       "impact": "official_caution",
-      "observed_at": "2026-12-01T21:51:00Z",
+      "observed_at": "2026-12-02T04:42:00Z",
       "official_guidance": "Inexperienced swimmers should remain out of the water due to dangerous surf conditions.",
       "official_status": "advisory",
-      "onset_at": "2026-12-01T21:51:00Z",
-      "published_at": "2026-12-01T21:51:00Z",
+      "onset_at": "2026-12-02T04:42:00Z",
+      "published_at": "2026-12-02T04:42:00Z",
       "source": {
         "publisher": "National Weather Service",
-        "retrieved_at": "2026-12-01T22:49:00Z",
+        "retrieved_at": "2026-12-02T06:01:14Z",
         "url": "https://forecast.weather.gov/showsigwx.php?warnzone=CAZ043&warncounty=CAC073"
       },
       "status": "active",
-      "summary": "High Surf Advisory issued December 1 at 1:51PM PST until December 2 at 10:00PM PST by NWS San Diego CA",
-      "verification": "official"
-    },
-    {
-      "affected_area": "Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands",
-      "affected_location_ids": [
-        "leo-carrillo",
-        "pelican-point-crystal-cove",
-        "rockpile-beach",
-        "white-point"
-      ],
-      "category": "weather",
-      "expires_at": "2026-12-02T00:00:00Z",
-      "headline": "Special Marine Warning",
-      "id": "sha256:f65691d66867ae6677c75367ad173260023003dd912f379502f2ac4f17aa1c05",
-      "impact": "official_restriction",
-      "observed_at": "2026-12-01T22:06:00Z",
-      "official_guidance": "Move to safe harbor until hazardous weather passes. Thunderstorms can produce sudden waterspouts. Waterspouts can easily overturn boats and create locally hazardous seas. Seek safe harbor immediately.",
-      "official_status": "warning",
-      "onset_at": "2026-12-01T22:06:00Z",
-      "published_at": "2026-12-01T22:06:00Z",
-      "source": {
-        "publisher": "National Weather Service",
-        "retrieved_at": "2026-12-01T22:49:00Z",
-        "url": "https://forecast.weather.gov/showsigwx.php?warnzone=PZZ655&warncounty=PZC655"
-      },
-      "status": "active",
-      "summary": "Special Marine Warning issued December 1 at 2:06PM PST until December 1 at 4:00PM PST by NWS Los Angeles/Oxnard CA",
-      "verification": "official"
-    },
-    {
-      "affected_area": "Coastal Waters from San Mateo Point to the Mexican Border and out to 10 nm",
-      "affected_location_ids": [
-        "bird-rock-reef",
-        "cabrillo-tidepools",
-        "childrens-pool-casa-beach",
-        "dike-rock-scripps-beach",
-        "hospital-point",
-        "la-jolla-cove",
-        "ocean-beach-pier-reefs",
-        "shell-beach-seal-rock",
-        "sunset-cliffs-reef",
-        "swamis-reef",
-        "tourmaline-reef",
-        "windansea-reef"
-      ],
-      "category": "weather",
-      "expires_at": "2026-12-02T00:00:00Z",
-      "headline": "Gale Warning",
-      "id": "sha256:fa0c2fe3aed9e63c069e66af57cfa8c7f4e1327a05ca702aebeda9aad696a0ab",
-      "impact": "official_restriction",
-      "observed_at": "2026-12-01T10:08:00Z",
-      "official_guidance": "Mariners should alter plans to avoid these hazardous conditions. Remain in port, seek safe harbor, alter course, and/or secure the vessel for severe conditions.",
-      "official_status": "warning",
-      "onset_at": "2026-12-01T10:08:00Z",
-      "published_at": "2026-12-01T10:08:00Z",
-      "source": {
-        "publisher": "National Weather Service",
-        "retrieved_at": "2026-12-01T22:49:00Z",
-        "url": "https://forecast.weather.gov/showsigwx.php?warnzone=PZZ740&warncounty=PZC740"
-      },
-      "status": "active",
-      "summary": "Gale Warning issued December 1 at 2:08AM PST until December 1 at 4:00PM PST by NWS San Diego CA",
+      "summary": "High Surf Advisory issued December 1 at 8:42PM PST until December 2 at 10:00PM PST by NWS San Diego CA",
       "verification": "official"
     }
   ],
@@ -400,15 +381,15 @@
       "visit_guidance": {
         "basis": "Best estimate: tide times from the NOAA La Jolla gauge, 4 mi away, judged against the 1.0 ft tide guide reviewed for Dike Rock Tidepools. Surf and weather are forecast for this spot.",
         "bullets": [
-          "Surf 8.7 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
+          "Surf 8.9 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
           "The lowest water is after dark (0.6 ft at 9:34 PM), 1.6 ft lower than the daylight low.",
           "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:11 PM at -0.7 ft.",
-          "Water is running 1.6 ft above prediction; expect less exposed reef.",
+          "Water is running 1.9 ft above prediction; expect less exposed reef.",
           "Around 10:00 AM: 64°F, gusts 34 mph, 13% rain, UV 2."
         ],
         "commentary": {
           "sources": [],
-          "text": "National Weather Service Gale Warning: skip the tidepools and keep kids away from the shore until it passes. The tide forecast below is for planning another day."
+          "text": "National Weather Service High Surf Advisory: watch the surf, stay off wet rock near the water, and keep kids close. Estimate from the La Jolla gauge (4 mi): lowest daylight water 2.2 ft at 9:31 AM. Surf 8.9 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools."
         },
         "headline": "Estimate from the La Jolla gauge (4 mi): lowest daylight water 2.2 ft at 9:31 AM.",
         "indicators": {
@@ -436,7 +417,7 @@
             "daylight": false,
             "feet": 0.574
           },
-          "observed_offset_feet": 1.58,
+          "observed_offset_feet": 1.93,
           "range_feet": 3.85,
           "range_ratio": 0.72,
           "station_name": "La Jolla",
@@ -446,7 +427,7 @@
           "target_date": "2026-12-01",
           "tide_threshold_feet": 1.0,
           "window_surf": {
-            "wave_height_feet": 8.727,
+            "wave_height_feet": 8.858,
             "wave_period_seconds": 7.35
           },
           "window_weather": {
@@ -462,27 +443,27 @@
         "templated": {
           "basis": "Best estimate: tide times from the NOAA La Jolla gauge, {d:6.3} away, judged against the 1.0 ft tide guide reviewed for Dike Rock Tidepools. Surf and weather are forecast for this spot.",
           "bullets": [
-            "Surf 8.7 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
+            "Surf 8.9 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
             "The lowest water is after dark (0.6 ft at 9:34 PM), 1.6 ft lower than the daylight low.",
             "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:11 PM at -0.7 ft.",
-            "Water is running 1.6 ft above prediction; expect less exposed reef.",
+            "Water is running 1.9 ft above prediction; expect less exposed reef.",
             "Around 10:00 AM: {t:64}, gusts {w:34}, 13% rain, UV 2."
           ],
           "headline": "Estimate from the La Jolla gauge ({d:6.3}): lowest daylight water 2.2 ft at 9:31 AM."
         }
       },
       "weather": {
-        "apparent_temperature_f": 54.9,
+        "apparent_temperature_f": 54.2,
         "forecast_date_local": "2026-12-01",
         "forecast_time_zone": "America/Los_Angeles",
-        "observed_at": "2026-12-01T22:45:00Z",
-        "precipitation_probability_max": 100.0,
-        "temperature_f": 62.2,
+        "observed_at": "2026-12-02T06:00:00Z",
+        "precipitation_probability_max": 99.0,
+        "temperature_f": 55.8,
         "temperature_high_f": 67.9,
-        "temperature_low_f": 54.3,
-        "weather_code": 65,
-        "wind_gusts_mph": 32.9,
-        "wind_speed_mph": 21.4
+        "temperature_low_f": 54.4,
+        "weather_code": 61,
+        "wind_gusts_mph": 14.8,
+        "wind_speed_mph": 6.4
       }
     },
     {
@@ -500,7 +481,7 @@
           "super_low_tide": false,
           "tide_data_available": true,
           "tide_threshold_feet": 1.5,
-          "wind_gusts_mph": 39.4
+          "wind_gusts_mph": 11.4
         },
         "level": "poor",
         "reason": "100% chance of precipitation. 100% chance of precipitation."
@@ -512,13 +493,13 @@
           "Surf 8.2 ft at 7 s around 10:00 AM, above this site's 3.0 ft limit.",
           "The lowest water is after dark (0.7 ft at 9:40 PM), 1.7 ft lower than the daylight low.",
           "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.5 ft in daylight, lowest Tue 3:11 PM at -0.6 ft.",
-          "Water is running 1.9 ft above prediction; expect less exposed reef.",
+          "Water is running 2.1 ft above prediction; expect less exposed reef.",
           "Around 10:00 AM: 64°F, gusts 38 mph, 9% rain, UV 2.",
           "Site note: Keep watch for incoming waves. Surf is above this site's limit."
         ],
         "commentary": {
           "sources": [],
-          "text": "National Weather Service Gale Warning: skip the tidepools and keep kids away from the shore until it passes. The tide forecast below is for planning another day."
+          "text": "National Weather Service High Surf Advisory: watch the surf, stay off wet rock near the water, and keep kids close. Poor day for tidepooling. Surf 8.2 ft at 7 s around 10:00 AM, above this site's 3.0 ft limit."
         },
         "headline": "Poor day for tidepooling.",
         "indicators": {
@@ -541,7 +522,7 @@
             "daylight": false,
             "feet": 0.674
           },
-          "observed_offset_feet": 1.93,
+          "observed_offset_feet": 2.1,
           "range_feet": 4.12,
           "range_ratio": 0.72,
           "station_name": "San Diego",
@@ -552,7 +533,7 @@
           "tide_threshold_feet": 1.5,
           "window_surf": {
             "wave_height_feet": 8.202,
-            "wave_period_seconds": 7.4
+            "wave_period_seconds": 7.45
           },
           "window_weather": {
             "precipitation_probability": 9,
@@ -592,7 +573,7 @@
             "Surf 8.2 ft at 7 s around 10:00 AM, above this site's 3.0 ft limit.",
             "The lowest water is after dark (0.7 ft at 9:40 PM), 1.7 ft lower than the daylight low.",
             "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.5 ft in daylight, lowest Tue 3:11 PM at -0.6 ft.",
-            "Water is running 1.9 ft above prediction; expect less exposed reef.",
+            "Water is running 2.1 ft above prediction; expect less exposed reef.",
             "Around 10:00 AM: {t:64}, gusts {w:38}, 9% rain, UV 2.",
             "Site note: Keep watch for incoming waves. Surf is above this site's limit."
           ],
@@ -600,17 +581,17 @@
         }
       },
       "weather": {
-        "apparent_temperature_f": 51.9,
+        "apparent_temperature_f": 55.4,
         "forecast_date_local": "2026-12-01",
         "forecast_time_zone": "America/Los_Angeles",
-        "observed_at": "2026-12-01T22:45:00Z",
+        "observed_at": "2026-12-02T06:00:00Z",
         "precipitation_probability_max": 100.0,
-        "temperature_f": 61.9,
+        "temperature_f": 57.7,
         "temperature_high_f": 66.9,
-        "temperature_low_f": 55.3,
+        "temperature_low_f": 55.0,
         "weather_code": 63,
-        "wind_gusts_mph": 39.4,
-        "wind_speed_mph": 27.8
+        "wind_gusts_mph": 11.4,
+        "wind_speed_mph": 8.1
       }
     },
     {
@@ -628,7 +609,7 @@
           "super_low_tide": false,
           "tide_data_available": true,
           "tide_threshold_feet": 1.0,
-          "wind_gusts_mph": 22.8
+          "wind_gusts_mph": 4.9
         },
         "level": "poor",
         "reason": "100% chance of precipitation. 100% chance of precipitation."
@@ -637,16 +618,22 @@
       "visit_guidance": {
         "basis": "Based on this site's reviewed 1.0 ft tide guide and predictions from the NOAA Santa Barbara gauge. Surf and weather are forecast for this spot.",
         "bullets": [
-          "Surf 6.4 ft at 9 s around 10:00 AM, above this site's 3.0 ft limit.",
+          "Surf 6.2 ft at 9 s around 10:00 AM, above this site's 3.0 ft limit.",
           "The lowest water is after dark (0.6 ft at 9:59 PM), 1.7 ft lower than the daylight low.",
           "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:44 PM at -0.7 ft.",
-          "Water is running 1.7 ft above prediction; expect less exposed reef.",
+          "Water is running 2.0 ft above prediction; expect less exposed reef.",
           "Around 10:00 AM: 62°F, gusts 8 mph, 99% rain, UV 0.",
           "Site notes: Wet algae-covered rocks are slippery; Natural tar on the rocks and sand stains shoes and clothes; Rising tide covers the reef quickly; and 1 more."
         ],
         "commentary": {
-          "sources": [],
-          "text": "National Weather Service Beach Hazards Statement: watch the surf, stay off wet rock near the water, and keep kids close. Poor day for tidepooling. Surf 6.4 ft at 9 s around 10:00 AM, above this site's 3.0 ft limit."
+          "sources": [
+            {
+              "label": "source1",
+              "name": "parkstatus.today",
+              "url": "https://parkstatus.today/park/carpinteria-sb/"
+            }
+          ],
+          "text": "National Weather Service Beach Hazards Statement: watch the surf, stay off wet rock near the water, and keep kids close. With a Beach Hazards Statement in effect and heavy rain expected, today is not the day to visit Carpinteria State Beach (source1). The surf is running high, and wet, algae-covered rocks make for slippery conditions. Skip the trip and check back later when the weather clears and the tide exposes more reef."
         },
         "headline": "Poor day for tidepooling.",
         "indicators": {
@@ -669,7 +656,7 @@
             "daylight": false,
             "feet": 0.555
           },
-          "observed_offset_feet": 1.7,
+          "observed_offset_feet": 1.96,
           "range_feet": 4.05,
           "range_ratio": 0.75,
           "station_name": "Santa Barbara",
@@ -679,8 +666,8 @@
           "target_date": "2026-12-01",
           "tide_threshold_feet": 1.0,
           "window_surf": {
-            "wave_height_feet": 6.43,
-            "wave_period_seconds": 9.25
+            "wave_height_feet": 6.234,
+            "wave_period_seconds": 9.45
           },
           "window_weather": {
             "precipitation_probability": 99,
@@ -716,10 +703,10 @@
         "templated": {
           "basis": "Based on this site's reviewed 1.0 ft tide guide and predictions from the NOAA Santa Barbara gauge. Surf and weather are forecast for this spot.",
           "bullets": [
-            "Surf 6.4 ft at 9 s around 10:00 AM, above this site's 3.0 ft limit.",
+            "Surf 6.2 ft at 9 s around 10:00 AM, above this site's 3.0 ft limit.",
             "The lowest water is after dark (0.6 ft at 9:59 PM), 1.7 ft lower than the daylight low.",
             "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:44 PM at -0.7 ft.",
-            "Water is running 1.7 ft above prediction; expect less exposed reef.",
+            "Water is running 2.0 ft above prediction; expect less exposed reef.",
             "Around 10:00 AM: {t:62}, gusts {w:8}, 99% rain, UV 0.",
             "Site notes: Wet algae-covered rocks are slippery; Natural tar on the rocks and sand stains shoes and clothes; Rising tide covers the reef quickly; and 1 more."
           ],
@@ -734,30 +721,25 @@
             },
             {
               "label": "source2",
-              "name": "The Santa Barbara Independent",
-              "url": "https://www.independent.com/2026/11/24/evacuation-warning-issued-for-coastal-areas-of-montecito-summerland-and-carpinteria-due-to-potential-coastal-flooding/"
-            },
-            {
-              "label": "source3",
               "name": "It",
               "url": "https://itsabeachday.com/beaches/carpinteria-state-beach/"
             }
           ],
-          "summary": "Carpinteria State Beach is currently subject to an evacuation warning for coastal areas including Montecito, Summerland, and Carpinteria due to potential coastal flooding (source2). The park status for Carpinteria SB is available for checking (source1), and current water quality and swim safety information for the beach can be found through local updates (source3)."
+          "summary": "Carpinteria State Beach is currently open, as indicated by park status updates (source1). Concurrently, local reports address water quality and swim safety conditions at the beach (source2). These sources provide current operational and environmental information for the area without offering specific safety recommendations or detailed metrics."
         }
       },
       "weather": {
         "apparent_temperature_f": 58.5,
         "forecast_date_local": "2026-12-01",
         "forecast_time_zone": "America/Los_Angeles",
-        "observed_at": "2026-12-01T22:45:00Z",
+        "observed_at": "2026-12-02T06:00:00Z",
         "precipitation_probability_max": 100.0,
-        "temperature_f": 61.1,
+        "temperature_f": 59.0,
         "temperature_high_f": 63.9,
-        "temperature_low_f": 58.0,
+        "temperature_low_f": 57.8,
         "weather_code": 3,
-        "wind_gusts_mph": 22.8,
-        "wind_speed_mph": 9.8
+        "wind_gusts_mph": 4.9,
+        "wind_speed_mph": 2.2
       }
     },
     {
@@ -765,16 +747,16 @@
       "visit_guidance": {
         "basis": "Best estimate: tide times from the NOAA La Jolla gauge, 2 mi away, judged against the 1.0 ft tide guide reviewed for Dike Rock Tidepools. Surf and weather are forecast for this spot.",
         "bullets": [
-          "Surf 8.1 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
+          "Surf 8.3 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
           "The lowest water is after dark (0.6 ft at 9:34 PM), 1.6 ft lower than the daylight low.",
           "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:11 PM at -0.7 ft.",
-          "Water is running 1.6 ft above prediction; expect less exposed reef.",
+          "Water is running 1.9 ft above prediction; expect less exposed reef.",
           "Around 10:00 AM: 64°F, gusts 36 mph, 15% rain, UV 2.",
           "Harbor seal pupping: the Children's Pool beach is typically closed to entry; observe from the walkway and keep clear."
         ],
         "commentary": {
           "sources": [],
-          "text": "National Weather Service Gale Warning: skip the tidepools and keep kids away from the shore until it passes. The tide forecast below is for planning another day."
+          "text": "National Weather Service High Surf Advisory: watch the surf, stay off wet rock near the water, and keep kids close. Estimate from the La Jolla gauge (2 mi): lowest daylight water 2.2 ft at 9:31 AM. Surf 8.3 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools."
         },
         "headline": "Estimate from the La Jolla gauge (2 mi): lowest daylight water 2.2 ft at 9:31 AM.",
         "indicators": {
@@ -802,7 +784,7 @@
             "daylight": false,
             "feet": 0.574
           },
-          "observed_offset_feet": 1.58,
+          "observed_offset_feet": 1.93,
           "range_feet": 3.85,
           "range_ratio": 0.72,
           "seasonal_note": "Harbor seal pupping: the Children's Pool beach is typically closed to entry; observe from the walkway and keep clear.",
@@ -813,8 +795,8 @@
           "target_date": "2026-12-01",
           "tide_threshold_feet": 1.0,
           "window_surf": {
-            "wave_height_feet": 8.071,
-            "wave_period_seconds": 7.25
+            "wave_height_feet": 8.333,
+            "wave_period_seconds": 7.15
           },
           "window_weather": {
             "precipitation_probability": 15,
@@ -829,10 +811,10 @@
         "templated": {
           "basis": "Best estimate: tide times from the NOAA La Jolla gauge, {d:2.9} away, judged against the 1.0 ft tide guide reviewed for Dike Rock Tidepools. Surf and weather are forecast for this spot.",
           "bullets": [
-            "Surf 8.1 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
+            "Surf 8.3 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
             "The lowest water is after dark (0.6 ft at 9:34 PM), 1.6 ft lower than the daylight low.",
             "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:11 PM at -0.7 ft.",
-            "Water is running 1.6 ft above prediction; expect less exposed reef.",
+            "Water is running 1.9 ft above prediction; expect less exposed reef.",
             "Around 10:00 AM: {t:64}, gusts {w:36}, 15% rain, UV 2.",
             "Harbor seal pupping: the Children's Pool beach is typically closed to entry; observe from the walkway and keep clear."
           ],
@@ -846,21 +828,21 @@
               "url": "https://www.sideguysolutions.com/ocean-water-quality-today-la-jolla.html"
             }
           ],
-          "summary": "SideGuy Solutions reports on La Jolla water quality, asking whether the ocean is currently clean. This background information provides context for local conditions without offering specific safety assessments or recommendations for tidepooling activities. (source1)"
+          "summary": "The County of San Diego provides a beach water map for La Jolla, featuring spot-by-spot updates and a 72-hour rule following rainfall. This information is available through SideGuy, which aggregates 16 postings to help users understand current water quality conditions in the area (source1)."
         }
       },
       "weather": {
-        "apparent_temperature_f": 53.4,
+        "apparent_temperature_f": 50.7,
         "forecast_date_local": "2026-12-01",
         "forecast_time_zone": "America/Los_Angeles",
-        "observed_at": "2026-12-01T22:45:00Z",
-        "precipitation_probability_max": 99.0,
-        "temperature_f": 62.0,
+        "observed_at": "2026-12-02T06:00:00Z",
+        "precipitation_probability_max": 100.0,
+        "temperature_f": 55.1,
         "temperature_high_f": 67.0,
-        "temperature_low_f": 53.7,
-        "weather_code": 61,
-        "wind_gusts_mph": 38.9,
-        "wind_speed_mph": 25.8
+        "temperature_low_f": 54.1,
+        "weather_code": 55,
+        "wind_gusts_mph": 20.4,
+        "wind_speed_mph": 12.0
       }
     },
     {
@@ -878,7 +860,7 @@
           "super_low_tide": false,
           "tide_data_available": true,
           "tide_threshold_feet": 1.0,
-          "wind_gusts_mph": 7.8
+          "wind_gusts_mph": 17.7
         },
         "level": "poor",
         "reason": "100% chance of precipitation. 100% chance of precipitation."
@@ -887,16 +869,16 @@
       "visit_guidance": {
         "basis": "Based on this site's reviewed 1.0 ft tide guide and predictions from the NOAA Santa Barbara gauge. Surf and weather are forecast for this spot.",
         "bullets": [
-          "Surf 6.4 ft at 10 s around 10:00 AM, above this site's 3.0 ft limit.",
+          "Surf 6.3 ft at 10 s around 10:00 AM, above this site's 3.0 ft limit.",
           "The lowest water is after dark (0.6 ft at 9:59 PM), 1.7 ft lower than the daylight low.",
           "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:44 PM at -0.7 ft.",
-          "Water is running 1.7 ft above prediction; expect less exposed reef.",
+          "Water is running 2.0 ft above prediction; expect less exposed reef.",
           "Around 10:00 AM: 62°F, gusts 32 mph, 45% rain, UV 1.",
           "Site notes: Wet algae-covered rocks are slippery; Natural tar on the rocks and sand stains shoes and clothes; Rising tide covers the reef quickly; and 2 more."
         ],
         "commentary": {
           "sources": [],
-          "text": "National Weather Service Beach Hazards Statement: watch the surf, stay off wet rock near the water, and keep kids close. Poor day for tidepooling. Surf 6.4 ft at 10 s around 10:00 AM, above this site's 3.0 ft limit."
+          "text": "National Weather Service Beach Hazards Statement: watch the surf, stay off wet rock near the water, and keep kids close. With a Beach Hazards Statement in effect and heavy surf, today is a poor day for tidepooling. The combination of high waves and rain makes the slippery, tar-stained rocks difficult to navigate. It is best to pick another day rather than risk getting caught by the rising tide or poor visibility."
         },
         "headline": "Poor day for tidepooling.",
         "indicators": {
@@ -919,7 +901,7 @@
             "daylight": false,
             "feet": 0.555
           },
-          "observed_offset_feet": 1.7,
+          "observed_offset_feet": 1.96,
           "range_feet": 4.05,
           "range_ratio": 0.75,
           "station_name": "Santa Barbara",
@@ -929,8 +911,8 @@
           "target_date": "2026-12-01",
           "tide_threshold_feet": 1.0,
           "window_surf": {
-            "wave_height_feet": 6.43,
-            "wave_period_seconds": 9.7
+            "wave_height_feet": 6.299,
+            "wave_period_seconds": 9.9
           },
           "window_weather": {
             "precipitation_probability": 45,
@@ -971,10 +953,10 @@
         "templated": {
           "basis": "Based on this site's reviewed 1.0 ft tide guide and predictions from the NOAA Santa Barbara gauge. Surf and weather are forecast for this spot.",
           "bullets": [
-            "Surf 6.4 ft at 10 s around 10:00 AM, above this site's 3.0 ft limit.",
+            "Surf 6.3 ft at 10 s around 10:00 AM, above this site's 3.0 ft limit.",
             "The lowest water is after dark (0.6 ft at 9:59 PM), 1.7 ft lower than the daylight low.",
             "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:44 PM at -0.7 ft.",
-            "Water is running 1.7 ft above prediction; expect less exposed reef.",
+            "Water is running 2.0 ft above prediction; expect less exposed reef.",
             "Around 10:00 AM: {t:62}, gusts {w:32}, 45% rain, UV 1.",
             "Site notes: Wet algae-covered rocks are slippery; Natural tar on the rocks and sand stains shoes and clothes; Rising tide covers the reef quickly; and 2 more."
           ],
@@ -982,17 +964,17 @@
         }
       },
       "weather": {
-        "apparent_temperature_f": 61.4,
+        "apparent_temperature_f": 56.2,
         "forecast_date_local": "2026-12-01",
         "forecast_time_zone": "America/Los_Angeles",
-        "observed_at": "2026-12-01T22:45:00Z",
+        "observed_at": "2026-12-02T06:00:00Z",
         "precipitation_probability_max": 100.0,
-        "temperature_f": 61.8,
+        "temperature_f": 60.4,
         "temperature_high_f": 63.5,
-        "temperature_low_f": 56.5,
+        "temperature_low_f": 57.0,
         "weather_code": 3,
-        "wind_gusts_mph": 7.8,
-        "wind_speed_mph": 6.0
+        "wind_gusts_mph": 17.7,
+        "wind_speed_mph": 6.3
       }
     },
     {
@@ -1010,7 +992,7 @@
           "super_low_tide": false,
           "tide_data_available": true,
           "tide_threshold_feet": 1.0,
-          "wind_gusts_mph": 39.6
+          "wind_gusts_mph": 22.4
         },
         "level": "poor",
         "reason": "99% chance of precipitation. 99% chance of precipitation."
@@ -1019,16 +1001,16 @@
       "visit_guidance": {
         "basis": "Based on this site's reviewed 1.0 ft tide guide and predictions from the NOAA La Jolla gauge. Surf and weather are forecast for this spot.",
         "bullets": [
-          "Surf 8.1 ft at 7 s around 10:00 AM, above this site's 2.5 ft limit.",
+          "Surf 8.3 ft at 7 s around 10:00 AM, above this site's 2.5 ft limit.",
           "The lowest water is after dark (0.6 ft at 9:34 PM), 1.6 ft lower than the daylight low.",
           "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:11 PM at -0.7 ft.",
-          "Water is running 1.6 ft above prediction; expect less exposed reef.",
+          "Water is running 1.9 ft above prediction; expect less exposed reef.",
           "Around 10:00 AM: 64°F, gusts 36 mph, 22% rain, UV 2.",
           "Site note: Beach passage can be cut off by rising tide or surf. Surf is above this site's limit."
         ],
         "commentary": {
           "sources": [],
-          "text": "National Weather Service Gale Warning: skip the tidepools and keep kids away from the shore until it passes. The tide forecast below is for planning another day."
+          "text": "National Weather Service High Surf Advisory: watch the surf, stay off wet rock near the water, and keep kids close. Poor day for tidepooling. Surf 8.3 ft at 7 s around 10:00 AM, above this site's 2.5 ft limit."
         },
         "headline": "Poor day for tidepooling.",
         "indicators": {
@@ -1051,7 +1033,7 @@
             "daylight": false,
             "feet": 0.574
           },
-          "observed_offset_feet": 1.58,
+          "observed_offset_feet": 1.93,
           "range_feet": 3.85,
           "range_ratio": 0.72,
           "station_name": "La Jolla",
@@ -1061,8 +1043,8 @@
           "target_date": "2026-12-01",
           "tide_threshold_feet": 1.0,
           "window_surf": {
-            "wave_height_feet": 8.071,
-            "wave_period_seconds": 7.25
+            "wave_height_feet": 8.333,
+            "wave_period_seconds": 7.15
           },
           "window_weather": {
             "precipitation_probability": 22,
@@ -1099,10 +1081,10 @@
         "templated": {
           "basis": "Based on this site's reviewed 1.0 ft tide guide and predictions from the NOAA La Jolla gauge. Surf and weather are forecast for this spot.",
           "bullets": [
-            "Surf 8.1 ft at 7 s around 10:00 AM, above this site's 2.5 ft limit.",
+            "Surf 8.3 ft at 7 s around 10:00 AM, above this site's 2.5 ft limit.",
             "The lowest water is after dark (0.6 ft at 9:34 PM), 1.6 ft lower than the daylight low.",
             "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:11 PM at -0.7 ft.",
-            "Water is running 1.6 ft above prediction; expect less exposed reef.",
+            "Water is running 1.9 ft above prediction; expect less exposed reef.",
             "Around 10:00 AM: {t:64}, gusts {w:36}, 22% rain, UV 2.",
             "Site note: Beach passage can be cut off by rising tide or surf. Surf is above this site's limit."
           ],
@@ -1110,17 +1092,17 @@
         }
       },
       "weather": {
-        "apparent_temperature_f": 53.5,
+        "apparent_temperature_f": 49.9,
         "forecast_date_local": "2026-12-01",
         "forecast_time_zone": "America/Los_Angeles",
-        "observed_at": "2026-12-01T22:45:00Z",
+        "observed_at": "2026-12-02T06:00:00Z",
         "precipitation_probability_max": 99.0,
-        "temperature_f": 62.1,
+        "temperature_f": 54.9,
         "temperature_high_f": 67.4,
-        "temperature_low_f": 53.7,
-        "weather_code": 63,
-        "wind_gusts_mph": 39.6,
-        "wind_speed_mph": 25.3
+        "temperature_low_f": 54.1,
+        "weather_code": 3,
+        "wind_gusts_mph": 22.4,
+        "wind_speed_mph": 13.0
       }
     },
     {
@@ -1128,15 +1110,15 @@
       "visit_guidance": {
         "basis": "Best estimate: tide times from the NOAA La Jolla gauge, 2 mi away, judged against the 1.0 ft tide guide reviewed for Dike Rock Tidepools. Surf and weather are forecast for this spot.",
         "bullets": [
-          "Surf 8.1 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
+          "Surf 8.3 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
           "The lowest water is after dark (0.6 ft at 9:34 PM), 1.6 ft lower than the daylight low.",
           "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:11 PM at -0.7 ft.",
-          "Water is running 1.6 ft above prediction; expect less exposed reef.",
+          "Water is running 1.9 ft above prediction; expect less exposed reef.",
           "Around 10:00 AM: 64°F, gusts 36 mph, 15% rain, UV 2."
         ],
         "commentary": {
           "sources": [],
-          "text": "National Weather Service Gale Warning: skip the tidepools and keep kids away from the shore until it passes. The tide forecast below is for planning another day."
+          "text": "National Weather Service High Surf Advisory: watch the surf, stay off wet rock near the water, and keep kids close. Estimate from the La Jolla gauge (2 mi): lowest daylight water 2.2 ft at 9:31 AM. Surf 8.3 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools."
         },
         "headline": "Estimate from the La Jolla gauge (2 mi): lowest daylight water 2.2 ft at 9:31 AM.",
         "indicators": {
@@ -1164,7 +1146,7 @@
             "daylight": false,
             "feet": 0.574
           },
-          "observed_offset_feet": 1.58,
+          "observed_offset_feet": 1.93,
           "range_feet": 3.85,
           "range_ratio": 0.72,
           "station_name": "La Jolla",
@@ -1174,8 +1156,8 @@
           "target_date": "2026-12-01",
           "tide_threshold_feet": 1.0,
           "window_surf": {
-            "wave_height_feet": 8.071,
-            "wave_period_seconds": 7.25
+            "wave_height_feet": 8.333,
+            "wave_period_seconds": 7.15
           },
           "window_weather": {
             "precipitation_probability": 15,
@@ -1190,10 +1172,10 @@
         "templated": {
           "basis": "Best estimate: tide times from the NOAA La Jolla gauge, {d:3.6} away, judged against the 1.0 ft tide guide reviewed for Dike Rock Tidepools. Surf and weather are forecast for this spot.",
           "bullets": [
-            "Surf 8.1 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
+            "Surf 8.3 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
             "The lowest water is after dark (0.6 ft at 9:34 PM), 1.6 ft lower than the daylight low.",
             "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:11 PM at -0.7 ft.",
-            "Water is running 1.6 ft above prediction; expect less exposed reef.",
+            "Water is running 1.9 ft above prediction; expect less exposed reef.",
             "Around 10:00 AM: {t:64}, gusts {w:36}, 15% rain, UV 2."
           ],
           "headline": "Estimate from the La Jolla gauge ({d:3.6}): lowest daylight water 2.2 ft at 9:31 AM."
@@ -1206,21 +1188,21 @@
               "url": "https://www.sideguysolutions.com/ocean-water-quality-today-la-jolla.html"
             }
           ],
-          "summary": "SideGuy Solutions reports on current water quality conditions in La Jolla, addressing whether the ocean is clean today. This information provides background context for tidepooling activities in the area, focusing on the state of the water without offering specific safety recommendations or advice. (source1)"
+          "summary": "The County of San Diego provides a beach water map for La Jolla, featuring spot-by-spot updates and a 72-hour rule following rain events. This information is available through SideGuy La Jolla, which currently lists 16 postings regarding local water quality conditions for the area. (source1)"
         }
       },
       "weather": {
-        "apparent_temperature_f": 53.4,
+        "apparent_temperature_f": 50.7,
         "forecast_date_local": "2026-12-01",
         "forecast_time_zone": "America/Los_Angeles",
-        "observed_at": "2026-12-01T22:45:00Z",
-        "precipitation_probability_max": 99.0,
-        "temperature_f": 62.0,
+        "observed_at": "2026-12-02T06:00:00Z",
+        "precipitation_probability_max": 100.0,
+        "temperature_f": 55.1,
         "temperature_high_f": 67.0,
-        "temperature_low_f": 53.7,
-        "weather_code": 61,
-        "wind_gusts_mph": 38.9,
-        "wind_speed_mph": 25.8
+        "temperature_low_f": 54.1,
+        "weather_code": 55,
+        "wind_gusts_mph": 20.4,
+        "wind_speed_mph": 12.0
       }
     },
     {
@@ -1228,15 +1210,21 @@
       "visit_guidance": {
         "basis": "Best estimate: tide times from the NOAA La Jolla gauge, 1 mi away, judged against the 1.0 ft tide guide reviewed for Dike Rock Tidepools. Surf and weather are forecast for this spot.",
         "bullets": [
-          "Surf 8.1 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
+          "Surf 8.3 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
           "The lowest water is after dark (0.6 ft at 9:34 PM), 1.6 ft lower than the daylight low.",
           "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:11 PM at -0.7 ft.",
-          "Water is running 1.6 ft above prediction; expect less exposed reef.",
+          "Water is running 1.9 ft above prediction; expect less exposed reef.",
           "Around 10:00 AM: 64°F, gusts 36 mph, 15% rain, UV 2."
         ],
         "commentary": {
-          "sources": [],
-          "text": "National Weather Service Gale Warning: skip the tidepools and keep kids away from the shore until it passes. The tide forecast below is for planning another day."
+          "sources": [
+            {
+              "label": "source1",
+              "name": "www.sideguysolutions.com",
+              "url": "https://www.sideguysolutions.com/ocean-water-quality-today-la-jolla.html"
+            }
+          ],
+          "text": "National Weather Service High Surf Advisory: watch the surf, stay off wet rock near the water, and keep kids close. With a High Surf Advisory and water-quality warning active, skip the tidepools today. The 8.3 ft surf exceeds limits, and water is running high, leaving little exposed reef. Wait for the advisory to lift before planning a visit. (source1) </think> With a High Surf Advisory and water-quality warning active, skip the tidepools today. The 8.3 ft surf exceeds limits, and water is running high, leaving little exposed reef. Wait for the advisory to lift before planning a visit. (source1)"
         },
         "headline": "Estimate from the La Jolla gauge (1 mi): lowest daylight water 2.2 ft at 9:31 AM.",
         "indicators": {
@@ -1264,7 +1252,7 @@
             "daylight": false,
             "feet": 0.574
           },
-          "observed_offset_feet": 1.58,
+          "observed_offset_feet": 1.93,
           "range_feet": 3.85,
           "range_ratio": 0.72,
           "station_name": "La Jolla",
@@ -1274,8 +1262,8 @@
           "target_date": "2026-12-01",
           "tide_threshold_feet": 1.0,
           "window_surf": {
-            "wave_height_feet": 8.071,
-            "wave_period_seconds": 7.25
+            "wave_height_feet": 8.333,
+            "wave_period_seconds": 7.15
           },
           "window_weather": {
             "precipitation_probability": 15,
@@ -1290,10 +1278,10 @@
         "templated": {
           "basis": "Best estimate: tide times from the NOAA La Jolla gauge, {d:2.4} away, judged against the 1.0 ft tide guide reviewed for Dike Rock Tidepools. Surf and weather are forecast for this spot.",
           "bullets": [
-            "Surf 8.1 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
+            "Surf 8.3 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
             "The lowest water is after dark (0.6 ft at 9:34 PM), 1.6 ft lower than the daylight low.",
             "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:11 PM at -0.7 ft.",
-            "Water is running 1.6 ft above prediction; expect less exposed reef.",
+            "Water is running 1.9 ft above prediction; expect less exposed reef.",
             "Around 10:00 AM: {t:64}, gusts {w:36}, 15% rain, UV 2."
           ],
           "headline": "Estimate from the La Jolla gauge ({d:2.4}): lowest daylight water 2.2 ft at 9:31 AM."
@@ -1302,30 +1290,30 @@
           "sources": [
             {
               "label": "source1",
-              "name": "Voice of San Diego",
-              "url": "https://voiceofsandiego.org/2026/11/25/la-jolla-cove-is-headed-toward-a-partial-closure-after-a-year-of-internet-virality-some-say-its-not-enough/"
+              "name": "www.sideguysolutions.com",
+              "url": "https://www.sideguysolutions.com/ocean-water-quality-today-la-jolla.html"
             },
             {
               "label": "source2",
-              "name": "www.sideguysolutions.com",
-              "url": "https://www.sideguysolutions.com/ocean-water-quality-today-la-jolla.html"
+              "name": "Voice of San Diego",
+              "url": "https://voiceofsandiego.org/2026/11/25/la-jolla-cove-is-headed-toward-a-partial-closure-after-a-year-of-internet-virality-some-say-its-not-enough/"
             }
           ],
-          "summary": "La Jolla Cove is moving toward a partial closure following a year of internet virality, with some residents arguing the measure is insufficient (source1). Concurrently, local resources are tracking daily water quality conditions to inform visitors about the ocean's cleanliness (source2). These developments highlight ongoing concerns regarding visitor impact and environmental monitoring at the site."
+          "summary": "La Jolla water quality is tracked spot by spot on the County of San Diego's beach water map, which includes a 72-hour rule after rain (source1). Meanwhile, La Jolla Cove is moving toward a partial closure following a year of internet virality, a measure some residents say is insufficient (source2)."
         }
       },
       "weather": {
-        "apparent_temperature_f": 53.3,
+        "apparent_temperature_f": 50.6,
         "forecast_date_local": "2026-12-01",
         "forecast_time_zone": "America/Los_Angeles",
-        "observed_at": "2026-12-01T22:45:00Z",
-        "precipitation_probability_max": 99.0,
-        "temperature_f": 62.0,
+        "observed_at": "2026-12-02T06:00:00Z",
+        "precipitation_probability_max": 100.0,
+        "temperature_f": 55.0,
         "temperature_high_f": 66.9,
-        "temperature_low_f": 53.7,
-        "weather_code": 61,
-        "wind_gusts_mph": 38.9,
-        "wind_speed_mph": 25.8
+        "temperature_low_f": 54.0,
+        "weather_code": 55,
+        "wind_gusts_mph": 20.4,
+        "wind_speed_mph": 12.0
       }
     },
     {
@@ -1352,10 +1340,10 @@
       "visit_guidance": {
         "basis": "Based on this site's reviewed 1.0 ft tide guide and predictions from the NOAA Santa Monica gauge. Surf and weather are forecast for this spot.",
         "bullets": [
-          "Surf 8.1 ft at 7 s around 10:00 AM, above this site's 3.0 ft limit.",
+          "Surf 7.3 ft at 7 s around 10:00 AM, above this site's 3.0 ft limit.",
           "The lowest water is after dark (0.6 ft at 9:45 PM), 1.7 ft lower than the daylight low.",
           "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:21 PM at -0.7 ft.",
-          "Water is running 1.7 ft above prediction; expect less exposed reef.",
+          "Water is running 1.9 ft above prediction; expect less exposed reef.",
           "Around 10:00 AM: 62°F, gusts 23 mph, 89% rain, UV 0.",
           "Site notes: Wet algae-covered rocks are slippery; Waves can wash over the point and into the sea caves; Rising tide can cut off the rocks around Sequit Point; and 1 more."
         ],
@@ -1384,7 +1372,7 @@
             "daylight": false,
             "feet": 0.607
           },
-          "observed_offset_feet": 1.7,
+          "observed_offset_feet": 1.91,
           "range_feet": 3.94,
           "range_ratio": 0.72,
           "station_name": "Santa Monica",
@@ -1394,8 +1382,8 @@
           "target_date": "2026-12-01",
           "tide_threshold_feet": 1.0,
           "window_surf": {
-            "wave_height_feet": 8.071,
-            "wave_period_seconds": 7.0
+            "wave_height_feet": 7.349,
+            "wave_period_seconds": 7.3
           },
           "window_weather": {
             "precipitation_probability": 89,
@@ -1431,10 +1419,10 @@
         "templated": {
           "basis": "Based on this site's reviewed 1.0 ft tide guide and predictions from the NOAA Santa Monica gauge. Surf and weather are forecast for this spot.",
           "bullets": [
-            "Surf 8.1 ft at 7 s around 10:00 AM, above this site's 3.0 ft limit.",
+            "Surf 7.3 ft at 7 s around 10:00 AM, above this site's 3.0 ft limit.",
             "The lowest water is after dark (0.6 ft at 9:45 PM), 1.7 ft lower than the daylight low.",
             "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:21 PM at -0.7 ft.",
-            "Water is running 1.7 ft above prediction; expect less exposed reef.",
+            "Water is running 1.9 ft above prediction; expect less exposed reef.",
             "Around 10:00 AM: {t:62}, gusts {w:23}, 89% rain, UV 0.",
             "Site notes: Wet algae-covered rocks are slippery; Waves can wash over the point and into the sea caves; Rising tide can cut off the rocks around Sequit Point; and 1 more."
           ],
@@ -1442,17 +1430,17 @@
         }
       },
       "weather": {
-        "apparent_temperature_f": 50.9,
+        "apparent_temperature_f": 45.3,
         "forecast_date_local": "2026-12-01",
         "forecast_time_zone": "America/Los_Angeles",
-        "observed_at": "2026-12-01T22:45:00Z",
+        "observed_at": "2026-12-02T06:00:00Z",
         "precipitation_probability_max": 100.0,
-        "temperature_f": 60.3,
+        "temperature_f": 55.0,
         "temperature_high_f": 65.9,
-        "temperature_low_f": 55.9,
-        "weather_code": 51,
+        "temperature_low_f": 55.0,
+        "weather_code": 55,
         "wind_gusts_mph": 35.1,
-        "wind_speed_mph": 26.2
+        "wind_speed_mph": 20.2
       }
     },
     {
@@ -1460,15 +1448,15 @@
       "visit_guidance": {
         "basis": "Best estimate: tide times from the NOAA San Diego gauge, 5 mi away, judged against the 1.5 ft tide guide reviewed for Cabrillo National Monument Tidepools. Surf and weather are forecast for this spot.",
         "bullets": [
-          "Surf 9.3 ft at 7 s around 10:00 AM, above the 3.0 ft limit used at Cabrillo National Monument Tidepools.",
+          "Surf 9.3 ft at 8 s around 10:00 AM, above the 3.0 ft limit used at Cabrillo National Monument Tidepools.",
           "The lowest water is after dark (0.7 ft at 9:40 PM), 1.7 ft lower than the daylight low.",
           "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.5 ft in daylight, lowest Tue 3:11 PM at -0.6 ft.",
-          "Water is running 1.9 ft above prediction; expect less exposed reef.",
+          "Water is running 2.1 ft above prediction; expect less exposed reef.",
           "Around 10:00 AM: 65°F, gusts 34 mph, 11% rain, UV 2."
         ],
         "commentary": {
           "sources": [],
-          "text": "National Weather Service Gale Warning: skip the tidepools and keep kids away from the shore until it passes. The tide forecast below is for planning another day."
+          "text": "National Weather Service High Surf Advisory: watch the surf, stay off wet rock near the water, and keep kids close. Estimate from the San Diego gauge (5 mi): lowest daylight water 2.4 ft at 9:34 AM. Surf 9.3 ft at 8 s around 10:00 AM, above the 3.0 ft limit used at Cabrillo National Monument Tidepools."
         },
         "headline": "Estimate from the San Diego gauge (5 mi): lowest daylight water 2.4 ft at 9:34 AM.",
         "indicators": {
@@ -1496,7 +1484,7 @@
             "daylight": false,
             "feet": 0.674
           },
-          "observed_offset_feet": 1.93,
+          "observed_offset_feet": 2.1,
           "range_feet": 4.12,
           "range_ratio": 0.72,
           "station_name": "San Diego",
@@ -1507,7 +1495,7 @@
           "tide_threshold_feet": 1.5,
           "window_surf": {
             "wave_height_feet": 9.252,
-            "wave_period_seconds": 7.45
+            "wave_period_seconds": 7.55
           },
           "window_weather": {
             "precipitation_probability": 11,
@@ -1522,10 +1510,10 @@
         "templated": {
           "basis": "Best estimate: tide times from the NOAA San Diego gauge, {d:8.1} away, judged against the 1.5 ft tide guide reviewed for Cabrillo National Monument Tidepools. Surf and weather are forecast for this spot.",
           "bullets": [
-            "Surf 9.3 ft at 7 s around 10:00 AM, above the 3.0 ft limit used at Cabrillo National Monument Tidepools.",
+            "Surf 9.3 ft at 8 s around 10:00 AM, above the 3.0 ft limit used at Cabrillo National Monument Tidepools.",
             "The lowest water is after dark (0.7 ft at 9:40 PM), 1.7 ft lower than the daylight low.",
             "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.5 ft in daylight, lowest Tue 3:11 PM at -0.6 ft.",
-            "Water is running 1.9 ft above prediction; expect less exposed reef.",
+            "Water is running 2.1 ft above prediction; expect less exposed reef.",
             "Around 10:00 AM: {t:65}, gusts {w:34}, 11% rain, UV 2."
           ],
           "headline": "Estimate from the San Diego gauge ({d:8.1}): lowest daylight water 2.4 ft at 9:34 AM."
@@ -1535,29 +1523,29 @@
             {
               "label": "source1",
               "name": "NBC 7 San Diego",
-              "url": "https://www.nbcsandiego.com/news/local/county-environmental-health-opens-dog-beach-ahead-this-weeks-rain/4107916/"
+              "url": "https://www.nbcsandiego.com/news/local/ocean-beach-pier-damaged-more-as-imperial-beach-pier-reopens-after-king-tides/4107251/"
             },
             {
               "label": "source2",
               "name": "NBC 7 San Diego",
-              "url": "https://www.nbcsandiego.com/news/local/ocean-beach-pier-damaged-more-as-imperial-beach-pier-reopens-after-king-tides/4107251/"
+              "url": "https://www.nbcsandiego.com/news/local/county-environmental-health-opens-dog-beach-ahead-this-weeks-rain/4107916/"
             }
           ],
-          "summary": "Ocean Beach's Dog Beach has reopened following improvements in water quality (source1). Separately, one San Diego pier crumbled while another reopened after powerful Thanksgiving waves (source2). These recent developments reflect ongoing changes to local coastal infrastructure and access points in the San Diego area."
+          "summary": "King tides battered San Diego's coast, causing more damage to Ocean Beach Pier while Imperial Beach Pier weathered the waves, and one pier crumbled as another reopened (source1). Separately, San Diego County's Department of Environmental Health and Quality opened the San Diego River Dog Beach in Ocean Beach on Monday after water quality improved (source2)."
         }
       },
       "weather": {
-        "apparent_temperature_f": 56.4,
+        "apparent_temperature_f": 55.6,
         "forecast_date_local": "2026-12-01",
         "forecast_time_zone": "America/Los_Angeles",
-        "observed_at": "2026-12-01T22:45:00Z",
-        "precipitation_probability_max": 100.0,
-        "temperature_f": 62.2,
+        "observed_at": "2026-12-02T06:00:00Z",
+        "precipitation_probability_max": 99.0,
+        "temperature_f": 56.0,
         "temperature_high_f": 68.0,
-        "temperature_low_f": 54.4,
-        "weather_code": 65,
-        "wind_gusts_mph": 32.9,
-        "wind_speed_mph": 17.9
+        "temperature_low_f": 54.5,
+        "weather_code": 61,
+        "wind_gusts_mph": 13.0,
+        "wind_speed_mph": 4.1
       }
     },
     {
@@ -1575,7 +1563,7 @@
           "super_low_tide": false,
           "tide_data_available": true,
           "tide_threshold_feet": 1.5,
-          "wind_gusts_mph": 25.1
+          "wind_gusts_mph": 24.8
         },
         "level": "poor",
         "reason": "100% chance of precipitation. 100% chance of precipitation."
@@ -1584,7 +1572,7 @@
       "visit_guidance": {
         "basis": "Based on this site's reviewed 1.5 ft tide guide and predictions from the NOAA Newport Beach gauge. Surf and weather are forecast for this spot.",
         "bullets": [
-          "Surf 6.9 ft at 8 s around 10:00 AM, above this site's 3.0 ft limit.",
+          "Surf 7.1 ft at 8 s around 10:00 AM, above this site's 3.0 ft limit.",
           "The lowest water is after dark (0.6 ft at 9:42 PM), 1.6 ft lower than the daylight low.",
           "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.5 ft in daylight, lowest Tue 3:16 PM at -0.7 ft.",
           "Around 10:00 AM: 65°F, gusts 32 mph, 70% rain, UV 1.",
@@ -1624,8 +1612,8 @@
           "target_date": "2026-12-01",
           "tide_threshold_feet": 1.5,
           "window_surf": {
-            "wave_height_feet": 6.89,
-            "wave_period_seconds": 7.55
+            "wave_height_feet": 7.087,
+            "wave_period_seconds": 7.65
           },
           "window_weather": {
             "precipitation_probability": 70,
@@ -1657,7 +1645,7 @@
         "templated": {
           "basis": "Based on this site's reviewed 1.5 ft tide guide and predictions from the NOAA Newport Beach gauge. Surf and weather are forecast for this spot.",
           "bullets": [
-            "Surf 6.9 ft at 8 s around 10:00 AM, above this site's 3.0 ft limit.",
+            "Surf 7.1 ft at 8 s around 10:00 AM, above this site's 3.0 ft limit.",
             "The lowest water is after dark (0.6 ft at 9:42 PM), 1.6 ft lower than the daylight low.",
             "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.5 ft in daylight, lowest Tue 3:16 PM at -0.7 ft.",
             "Around 10:00 AM: {t:65}, gusts {w:32}, 70% rain, UV 1.",
@@ -1667,17 +1655,17 @@
         }
       },
       "weather": {
-        "apparent_temperature_f": 58.7,
+        "apparent_temperature_f": 49.6,
         "forecast_date_local": "2026-12-01",
         "forecast_time_zone": "America/Los_Angeles",
-        "observed_at": "2026-12-01T22:45:00Z",
+        "observed_at": "2026-12-02T06:00:00Z",
         "precipitation_probability_max": 100.0,
-        "temperature_f": 61.4,
+        "temperature_f": 55.4,
         "temperature_high_f": 66.8,
-        "temperature_low_f": 54.5,
+        "temperature_low_f": 54.9,
         "weather_code": 3,
-        "wind_gusts_mph": 25.1,
-        "wind_speed_mph": 11.7
+        "wind_gusts_mph": 24.8,
+        "wind_speed_mph": 14.6
       }
     },
     {
@@ -1695,7 +1683,7 @@
           "super_low_tide": false,
           "tide_data_available": true,
           "tide_threshold_feet": 1.5,
-          "wind_gusts_mph": 25.1
+          "wind_gusts_mph": 25.3
         },
         "level": "poor",
         "reason": "100% chance of precipitation. 100% chance of precipitation."
@@ -1704,7 +1692,7 @@
       "visit_guidance": {
         "basis": "Based on this site's reviewed 1.5 ft tide guide and predictions from the NOAA Newport Beach gauge. Surf and weather are forecast for this spot.",
         "bullets": [
-          "Surf 7.0 ft at 7 s around 10:00 AM, above this site's 2.5 ft limit.",
+          "Surf 7.4 ft at 7 s around 10:00 AM, above this site's 2.5 ft limit.",
           "The lowest water is after dark (0.6 ft at 9:42 PM), 1.6 ft lower than the daylight low.",
           "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.5 ft in daylight, lowest Tue 3:16 PM at -0.7 ft.",
           "Around 10:00 AM: 65°F, gusts 32 mph, 45% rain, UV 1.",
@@ -1745,7 +1733,7 @@
           "target_date": "2026-12-01",
           "tide_threshold_feet": 1.5,
           "window_surf": {
-            "wave_height_feet": 7.021,
+            "wave_height_feet": 7.415,
             "wave_period_seconds": 7.45
           },
           "window_weather": {
@@ -1784,7 +1772,7 @@
         "templated": {
           "basis": "Based on this site's reviewed 1.5 ft tide guide and predictions from the NOAA Newport Beach gauge. Surf and weather are forecast for this spot.",
           "bullets": [
-            "Surf 7.0 ft at 7 s around 10:00 AM, above this site's 2.5 ft limit.",
+            "Surf 7.4 ft at 7 s around 10:00 AM, above this site's 2.5 ft limit.",
             "The lowest water is after dark (0.6 ft at 9:42 PM), 1.6 ft lower than the daylight low.",
             "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.5 ft in daylight, lowest Tue 3:16 PM at -0.7 ft.",
             "Around 10:00 AM: {t:65}, gusts {w:32}, 45% rain, UV 1.",
@@ -1795,17 +1783,17 @@
         }
       },
       "weather": {
-        "apparent_temperature_f": 58.3,
+        "apparent_temperature_f": 50.5,
         "forecast_date_local": "2026-12-01",
         "forecast_time_zone": "America/Los_Angeles",
-        "observed_at": "2026-12-01T22:45:00Z",
+        "observed_at": "2026-12-02T06:00:00Z",
         "precipitation_probability_max": 100.0,
-        "temperature_f": 62.0,
+        "temperature_f": 54.9,
         "temperature_high_f": 67.3,
         "temperature_low_f": 54.6,
-        "weather_code": 51,
-        "wind_gusts_mph": 25.1,
-        "wind_speed_mph": 15.0
+        "weather_code": 3,
+        "wind_gusts_mph": 25.3,
+        "wind_speed_mph": 12.2
       }
     },
     {
@@ -1813,15 +1801,21 @@
       "visit_guidance": {
         "basis": "Best estimate: tide times from the NOAA La Jolla gauge, 2 mi away, judged against the 1.0 ft tide guide reviewed for Dike Rock Tidepools. Surf and weather are forecast for this spot.",
         "bullets": [
-          "Surf 8.1 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
+          "Surf 8.3 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
           "The lowest water is after dark (0.6 ft at 9:34 PM), 1.6 ft lower than the daylight low.",
           "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:11 PM at -0.7 ft.",
-          "Water is running 1.6 ft above prediction; expect less exposed reef.",
+          "Water is running 1.9 ft above prediction; expect less exposed reef.",
           "Around 10:00 AM: 64°F, gusts 36 mph, 15% rain, UV 2."
         ],
         "commentary": {
-          "sources": [],
-          "text": "National Weather Service Gale Warning: skip the tidepools and keep kids away from the shore until it passes. The tide forecast below is for planning another day."
+          "sources": [
+            {
+              "label": "source1",
+              "name": "www.sideguysolutions.com",
+              "url": "https://www.sideguysolutions.com/ocean-water-quality-today-la-jolla.html"
+            }
+          ],
+          "text": "National Weather Service High Surf Advisory: watch the surf, stay off wet rock near the water, and keep kids close. With a High Surf Advisory in effect and 8.3-foot waves, today’s conditions are too rough for a visit. The water is also running higher than predicted, limiting exposure. Skip the tidepool for now and check La Jolla water quality updates (source1) before planning a return when conditions calm down."
         },
         "headline": "Estimate from the La Jolla gauge (2 mi): lowest daylight water 2.2 ft at 9:31 AM.",
         "indicators": {
@@ -1849,7 +1843,7 @@
             "daylight": false,
             "feet": 0.574
           },
-          "observed_offset_feet": 1.58,
+          "observed_offset_feet": 1.93,
           "range_feet": 3.85,
           "range_ratio": 0.72,
           "station_name": "La Jolla",
@@ -1859,8 +1853,8 @@
           "target_date": "2026-12-01",
           "tide_threshold_feet": 1.0,
           "window_surf": {
-            "wave_height_feet": 8.071,
-            "wave_period_seconds": 7.25
+            "wave_height_feet": 8.333,
+            "wave_period_seconds": 7.15
           },
           "window_weather": {
             "precipitation_probability": 15,
@@ -1875,10 +1869,10 @@
         "templated": {
           "basis": "Best estimate: tide times from the NOAA La Jolla gauge, {d:2.7} away, judged against the 1.0 ft tide guide reviewed for Dike Rock Tidepools. Surf and weather are forecast for this spot.",
           "bullets": [
-            "Surf 8.1 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
+            "Surf 8.3 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
             "The lowest water is after dark (0.6 ft at 9:34 PM), 1.6 ft lower than the daylight low.",
             "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:11 PM at -0.7 ft.",
-            "Water is running 1.6 ft above prediction; expect less exposed reef.",
+            "Water is running 1.9 ft above prediction; expect less exposed reef.",
             "Around 10:00 AM: {t:64}, gusts {w:36}, 15% rain, UV 2."
           ],
           "headline": "Estimate from the La Jolla gauge ({d:2.7}): lowest daylight water 2.2 ft at 9:31 AM."
@@ -1891,21 +1885,21 @@
               "url": "https://www.sideguysolutions.com/ocean-water-quality-today-la-jolla.html"
             }
           ],
-          "summary": "SideGuy Solutions reports on current water quality conditions in La Jolla, addressing whether the ocean is clean today. This information provides context for local tidepooling activities by highlighting the status of the water, though it does not offer specific safety recommendations or detailed biological observations. (source1)"
+          "summary": "The County of San Diego provides a beach water map for La Jolla, featuring spot-by-spot updates and a 72-hour rule following rain events. This information is available through SideGuy, which aggregates 16 postings to help users understand current local water quality conditions without offering safety determinations. (source1)"
         }
       },
       "weather": {
-        "apparent_temperature_f": 53.4,
+        "apparent_temperature_f": 50.7,
         "forecast_date_local": "2026-12-01",
         "forecast_time_zone": "America/Los_Angeles",
-        "observed_at": "2026-12-01T22:45:00Z",
-        "precipitation_probability_max": 99.0,
-        "temperature_f": 62.0,
+        "observed_at": "2026-12-02T06:00:00Z",
+        "precipitation_probability_max": 100.0,
+        "temperature_f": 55.1,
         "temperature_high_f": 67.0,
-        "temperature_low_f": 53.7,
-        "weather_code": 61,
-        "wind_gusts_mph": 38.9,
-        "wind_speed_mph": 25.8
+        "temperature_low_f": 54.1,
+        "weather_code": 55,
+        "wind_gusts_mph": 20.4,
+        "wind_speed_mph": 12.0
       }
     },
     {
@@ -1913,15 +1907,15 @@
       "visit_guidance": {
         "basis": "Best estimate: tide times from the NOAA San Diego gauge, 5 mi away, judged against the 1.5 ft tide guide reviewed for Cabrillo National Monument Tidepools. Surf and weather are forecast for this spot.",
         "bullets": [
-          "Surf 9.3 ft at 7 s around 10:00 AM, above the 3.0 ft limit used at Cabrillo National Monument Tidepools.",
+          "Surf 9.3 ft at 8 s around 10:00 AM, above the 3.0 ft limit used at Cabrillo National Monument Tidepools.",
           "The lowest water is after dark (0.7 ft at 9:40 PM), 1.7 ft lower than the daylight low.",
           "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.5 ft in daylight, lowest Tue 3:11 PM at -0.6 ft.",
-          "Water is running 1.9 ft above prediction; expect less exposed reef.",
+          "Water is running 2.1 ft above prediction; expect less exposed reef.",
           "Around 10:00 AM: 65°F, gusts 37 mph, 8% rain, UV 2."
         ],
         "commentary": {
           "sources": [],
-          "text": "National Weather Service Gale Warning: skip the tidepools and keep kids away from the shore until it passes. The tide forecast below is for planning another day."
+          "text": "National Weather Service High Surf Advisory: watch the surf, stay off wet rock near the water, and keep kids close. Estimate from the San Diego gauge (5 mi): lowest daylight water 2.4 ft at 9:34 AM. Surf 9.3 ft at 8 s around 10:00 AM, above the 3.0 ft limit used at Cabrillo National Monument Tidepools."
         },
         "headline": "Estimate from the San Diego gauge (5 mi): lowest daylight water 2.4 ft at 9:34 AM.",
         "indicators": {
@@ -1949,7 +1943,7 @@
             "daylight": false,
             "feet": 0.674
           },
-          "observed_offset_feet": 1.93,
+          "observed_offset_feet": 2.1,
           "range_feet": 4.12,
           "range_ratio": 0.72,
           "station_name": "San Diego",
@@ -1960,7 +1954,7 @@
           "tide_threshold_feet": 1.5,
           "window_surf": {
             "wave_height_feet": 9.252,
-            "wave_period_seconds": 7.45
+            "wave_period_seconds": 7.55
           },
           "window_weather": {
             "precipitation_probability": 8,
@@ -1975,10 +1969,10 @@
         "templated": {
           "basis": "Best estimate: tide times from the NOAA San Diego gauge, {d:7.8} away, judged against the 1.5 ft tide guide reviewed for Cabrillo National Monument Tidepools. Surf and weather are forecast for this spot.",
           "bullets": [
-            "Surf 9.3 ft at 7 s around 10:00 AM, above the 3.0 ft limit used at Cabrillo National Monument Tidepools.",
+            "Surf 9.3 ft at 8 s around 10:00 AM, above the 3.0 ft limit used at Cabrillo National Monument Tidepools.",
             "The lowest water is after dark (0.7 ft at 9:40 PM), 1.7 ft lower than the daylight low.",
             "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.5 ft in daylight, lowest Tue 3:11 PM at -0.6 ft.",
-            "Water is running 1.9 ft above prediction; expect less exposed reef.",
+            "Water is running 2.1 ft above prediction; expect less exposed reef.",
             "Around 10:00 AM: {t:65}, gusts {w:37}, 8% rain, UV 2."
           ],
           "headline": "Estimate from the San Diego gauge ({d:7.8}): lowest daylight water 2.4 ft at 9:34 AM."
@@ -1991,21 +1985,21 @@
               "url": "https://www.nbcsandiego.com/news/local/county-environmental-health-opens-dog-beach-ahead-this-weeks-rain/4107916/"
             }
           ],
-          "summary": "Ocean Beach's Dog Beach has reopened following an improvement in water quality, according to NBC 7 San Diego (source1). This update provides context for visitors interested in the area, noting that the specific section of the beach is once again accessible after previous concerns regarding water conditions were addressed."
+          "summary": "San Diego County's Department of Environmental Health and Quality reopened the San Diego River Dog Beach in Ocean Beach on Monday. The decision followed an improvement in local water quality, allowing the area to resume operations after a period of closure. (source1)"
         }
       },
       "weather": {
-        "apparent_temperature_f": 54.5,
+        "apparent_temperature_f": 56.2,
         "forecast_date_local": "2026-12-01",
         "forecast_time_zone": "America/Los_Angeles",
-        "observed_at": "2026-12-01T22:45:00Z",
+        "observed_at": "2026-12-02T06:00:00Z",
         "precipitation_probability_max": 100.0,
-        "temperature_f": 62.3,
+        "temperature_f": 57.3,
         "temperature_high_f": 66.8,
-        "temperature_low_f": 54.8,
-        "weather_code": 65,
-        "wind_gusts_mph": 37.6,
-        "wind_speed_mph": 22.7
+        "temperature_low_f": 54.7,
+        "weather_code": 61,
+        "wind_gusts_mph": 13.9,
+        "wind_speed_mph": 5.7
       }
     },
     {
@@ -2013,15 +2007,15 @@
       "visit_guidance": {
         "basis": "Best estimate: tide times from the NOAA La Jolla gauge, 12 mi away, judged against the 1.0 ft tide guide reviewed for Dike Rock Tidepools. Surf and weather are forecast for this spot.",
         "bullets": [
-          "Surf 6.8 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
+          "Surf 7.3 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
           "The lowest water is after dark (0.6 ft at 9:34 PM), 1.6 ft lower than the daylight low.",
           "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:11 PM at -0.7 ft.",
-          "Water is running 1.6 ft above prediction; expect less exposed reef.",
+          "Water is running 1.9 ft above prediction; expect less exposed reef.",
           "Around 10:00 AM: 65°F, gusts 35 mph, 29% rain, UV 2."
         ],
         "commentary": {
           "sources": [],
-          "text": "National Weather Service Gale Warning: skip the tidepools and keep kids away from the shore until it passes. The tide forecast below is for planning another day."
+          "text": "National Weather Service High Surf Advisory: watch the surf, stay off wet rock near the water, and keep kids close. Estimate from the La Jolla gauge (12 mi): lowest daylight water 2.2 ft at 9:31 AM. Surf 7.3 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools."
         },
         "headline": "Estimate from the La Jolla gauge (12 mi): lowest daylight water 2.2 ft at 9:31 AM.",
         "indicators": {
@@ -2049,7 +2043,7 @@
             "daylight": false,
             "feet": 0.574
           },
-          "observed_offset_feet": 1.58,
+          "observed_offset_feet": 1.93,
           "range_feet": 3.85,
           "range_ratio": 0.72,
           "station_name": "La Jolla",
@@ -2059,8 +2053,8 @@
           "target_date": "2026-12-01",
           "tide_threshold_feet": 1.0,
           "window_surf": {
-            "wave_height_feet": 6.824,
-            "wave_period_seconds": 7.35
+            "wave_height_feet": 7.349,
+            "wave_period_seconds": 7.2
           },
           "window_weather": {
             "precipitation_probability": 29,
@@ -2075,27 +2069,42 @@
         "templated": {
           "basis": "Best estimate: tide times from the NOAA La Jolla gauge, {d:19.1} away, judged against the 1.0 ft tide guide reviewed for Dike Rock Tidepools. Surf and weather are forecast for this spot.",
           "bullets": [
-            "Surf 6.8 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
+            "Surf 7.3 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
             "The lowest water is after dark (0.6 ft at 9:34 PM), 1.6 ft lower than the daylight low.",
             "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:11 PM at -0.7 ft.",
-            "Water is running 1.6 ft above prediction; expect less exposed reef.",
+            "Water is running 1.9 ft above prediction; expect less exposed reef.",
             "Around 10:00 AM: {t:65}, gusts {w:35}, 29% rain, UV 2."
           ],
           "headline": "Estimate from the La Jolla gauge ({d:19.1}): lowest daylight water 2.2 ft at 9:31 AM."
+        },
+        "whats_going_on": {
+          "sources": [
+            {
+              "label": "source1",
+              "name": "The Coast News Group",
+              "url": "https://thecoastnews.com/encinitas-closes-access-points-at-beacons-grandview-beaches/"
+            },
+            {
+              "label": "source2",
+              "name": "Lineup Report",
+              "url": "https://lineupreport.com/spot/swamis"
+            }
+          ],
+          "summary": "City officials closed the Beacon’s Beach trail, parking lot, and Grandview Beach staircase on Monday due to failing bluff conditions (source1). Meanwhile, Swami’s surf report indicates conditions for intermediate and better surfers, with logs when small and shortboards when it pumps, alongside a seven-day forecast (source2)."
         }
       },
       "weather": {
-        "apparent_temperature_f": 51.4,
+        "apparent_temperature_f": 50.1,
         "forecast_date_local": "2026-12-01",
         "forecast_time_zone": "America/Los_Angeles",
-        "observed_at": "2026-12-01T22:45:00Z",
+        "observed_at": "2026-12-02T06:00:00Z",
         "precipitation_probability_max": 100.0,
-        "temperature_f": 61.3,
+        "temperature_f": 54.6,
         "temperature_high_f": 65.6,
-        "temperature_low_f": 54.1,
-        "weather_code": 65,
-        "wind_gusts_mph": 46.1,
-        "wind_speed_mph": 27.6
+        "temperature_low_f": 54.4,
+        "weather_code": 3,
+        "wind_gusts_mph": 23.5,
+        "wind_speed_mph": 11.0
       }
     },
     {
@@ -2103,15 +2112,15 @@
       "visit_guidance": {
         "basis": "Best estimate: tide times from the NOAA La Jolla gauge, 4 mi away, judged against the 1.0 ft tide guide reviewed for Dike Rock Tidepools. Surf and weather are forecast for this spot.",
         "bullets": [
-          "Surf 8.7 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
+          "Surf 8.9 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
           "The lowest water is after dark (0.6 ft at 9:34 PM), 1.6 ft lower than the daylight low.",
           "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:11 PM at -0.7 ft.",
-          "Water is running 1.6 ft above prediction; expect less exposed reef.",
+          "Water is running 1.9 ft above prediction; expect less exposed reef.",
           "Around 10:00 AM: 64°F, gusts 34 mph, 13% rain, UV 2."
         ],
         "commentary": {
           "sources": [],
-          "text": "National Weather Service Gale Warning: skip the tidepools and keep kids away from the shore until it passes. The tide forecast below is for planning another day."
+          "text": "National Weather Service High Surf Advisory: watch the surf, stay off wet rock near the water, and keep kids close. Estimate from the La Jolla gauge (4 mi): lowest daylight water 2.2 ft at 9:31 AM. Surf 8.9 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools."
         },
         "headline": "Estimate from the La Jolla gauge (4 mi): lowest daylight water 2.2 ft at 9:31 AM.",
         "indicators": {
@@ -2139,7 +2148,7 @@
             "daylight": false,
             "feet": 0.574
           },
-          "observed_offset_feet": 1.58,
+          "observed_offset_feet": 1.93,
           "range_feet": 3.85,
           "range_ratio": 0.72,
           "station_name": "La Jolla",
@@ -2149,7 +2158,7 @@
           "target_date": "2026-12-01",
           "tide_threshold_feet": 1.0,
           "window_surf": {
-            "wave_height_feet": 8.727,
+            "wave_height_feet": 8.858,
             "wave_period_seconds": 7.35
           },
           "window_weather": {
@@ -2165,27 +2174,27 @@
         "templated": {
           "basis": "Best estimate: tide times from the NOAA La Jolla gauge, {d:6.5} away, judged against the 1.0 ft tide guide reviewed for Dike Rock Tidepools. Surf and weather are forecast for this spot.",
           "bullets": [
-            "Surf 8.7 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
+            "Surf 8.9 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
             "The lowest water is after dark (0.6 ft at 9:34 PM), 1.6 ft lower than the daylight low.",
             "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:11 PM at -0.7 ft.",
-            "Water is running 1.6 ft above prediction; expect less exposed reef.",
+            "Water is running 1.9 ft above prediction; expect less exposed reef.",
             "Around 10:00 AM: {t:64}, gusts {w:34}, 13% rain, UV 2."
           ],
           "headline": "Estimate from the La Jolla gauge ({d:6.5}): lowest daylight water 2.2 ft at 9:31 AM."
         }
       },
       "weather": {
-        "apparent_temperature_f": 54.9,
+        "apparent_temperature_f": 54.2,
         "forecast_date_local": "2026-12-01",
         "forecast_time_zone": "America/Los_Angeles",
-        "observed_at": "2026-12-01T22:45:00Z",
-        "precipitation_probability_max": 100.0,
-        "temperature_f": 62.2,
+        "observed_at": "2026-12-02T06:00:00Z",
+        "precipitation_probability_max": 99.0,
+        "temperature_f": 55.8,
         "temperature_high_f": 67.9,
-        "temperature_low_f": 54.3,
-        "weather_code": 65,
-        "wind_gusts_mph": 32.9,
-        "wind_speed_mph": 21.4
+        "temperature_low_f": 54.4,
+        "weather_code": 61,
+        "wind_gusts_mph": 14.8,
+        "wind_speed_mph": 6.4
       }
     },
     {
@@ -2203,7 +2212,7 @@
           "super_low_tide": false,
           "tide_data_available": true,
           "tide_threshold_feet": 1.0,
-          "wind_gusts_mph": 13.6
+          "wind_gusts_mph": 18.6
         },
         "level": "poor",
         "reason": "100% chance of precipitation. 100% chance of precipitation."
@@ -2212,10 +2221,10 @@
       "visit_guidance": {
         "basis": "Based on this site's reviewed 1.0 ft tide guide and predictions from the NOAA Los Angeles gauge. Surf and weather are forecast for this spot.",
         "bullets": [
-          "Surf 7.3 ft at 7 s around 10:00 AM, above this site's 3.0 ft limit.",
+          "Surf 7.3 ft at 8 s around 10:00 AM, above this site's 3.0 ft limit.",
           "The lowest water is after dark (0.6 ft at 9:41 PM), 1.7 ft lower than the daylight low.",
           "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:17 PM at -0.7 ft.",
-          "Water is running 1.6 ft above prediction; expect less exposed reef.",
+          "Water is running 2.0 ft above prediction; expect less exposed reef.",
           "Around 10:00 AM: 64°F, gusts 26 mph, 100% rain, UV 0.",
           "Site notes: Wet algae-covered rocks are slippery; Waves can wash over the outer benches; Rising tide can cut off the rocks below the point; and 1 more."
         ],
@@ -2244,7 +2253,7 @@
             "daylight": false,
             "feet": 0.606
           },
-          "observed_offset_feet": 1.63,
+          "observed_offset_feet": 1.97,
           "range_feet": 4.07,
           "range_ratio": 0.74,
           "station_name": "Los Angeles",
@@ -2254,8 +2263,8 @@
           "target_date": "2026-12-01",
           "tide_threshold_feet": 1.0,
           "window_surf": {
-            "wave_height_feet": 7.349,
-            "wave_period_seconds": 7.45
+            "wave_height_feet": 7.283,
+            "wave_period_seconds": 7.65
           },
           "window_weather": {
             "precipitation_probability": 100,
@@ -2291,10 +2300,10 @@
         "templated": {
           "basis": "Based on this site's reviewed 1.0 ft tide guide and predictions from the NOAA Los Angeles gauge. Surf and weather are forecast for this spot.",
           "bullets": [
-            "Surf 7.3 ft at 7 s around 10:00 AM, above this site's 3.0 ft limit.",
+            "Surf 7.3 ft at 8 s around 10:00 AM, above this site's 3.0 ft limit.",
             "The lowest water is after dark (0.6 ft at 9:41 PM), 1.7 ft lower than the daylight low.",
             "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:17 PM at -0.7 ft.",
-            "Water is running 1.6 ft above prediction; expect less exposed reef.",
+            "Water is running 2.0 ft above prediction; expect less exposed reef.",
             "Around 10:00 AM: {t:64}, gusts {w:26}, 100% rain, UV 0.",
             "Site notes: Wet algae-covered rocks are slippery; Waves can wash over the outer benches; Rising tide can cut off the rocks below the point; and 1 more."
           ],
@@ -2302,17 +2311,17 @@
         }
       },
       "weather": {
-        "apparent_temperature_f": 61.1,
+        "apparent_temperature_f": 53.8,
         "forecast_date_local": "2026-12-01",
         "forecast_time_zone": "America/Los_Angeles",
-        "observed_at": "2026-12-01T22:45:00Z",
+        "observed_at": "2026-12-02T06:00:00Z",
         "precipitation_probability_max": 100.0,
-        "temperature_f": 61.5,
+        "temperature_f": 57.3,
         "temperature_high_f": 65.7,
-        "temperature_low_f": 56.0,
-        "weather_code": 53,
-        "wind_gusts_mph": 13.6,
-        "wind_speed_mph": 8.7
+        "temperature_low_f": 55.1,
+        "weather_code": 61,
+        "wind_gusts_mph": 18.6,
+        "wind_speed_mph": 11.7
       }
     },
     {
@@ -2320,15 +2329,15 @@
       "visit_guidance": {
         "basis": "Best estimate: tide times from the NOAA La Jolla gauge, 3 mi away, judged against the 1.0 ft tide guide reviewed for Dike Rock Tidepools. Surf and weather are forecast for this spot.",
         "bullets": [
-          "Surf 8.7 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
+          "Surf 8.9 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
           "The lowest water is after dark (0.6 ft at 9:34 PM), 1.6 ft lower than the daylight low.",
           "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:11 PM at -0.7 ft.",
-          "Water is running 1.6 ft above prediction; expect less exposed reef.",
+          "Water is running 1.9 ft above prediction; expect less exposed reef.",
           "Around 10:00 AM: 64°F, gusts 36 mph, 15% rain, UV 2."
         ],
         "commentary": {
           "sources": [],
-          "text": "National Weather Service Gale Warning: skip the tidepools and keep kids away from the shore until it passes. The tide forecast below is for planning another day."
+          "text": "National Weather Service High Surf Advisory: watch the surf, stay off wet rock near the water, and keep kids close. With a High Surf Advisory in effect and 8.9-foot waves crashing in, today’s conditions are too rough for a visit. The water is also running higher than predicted, leaving less reef exposed. It is best to pick another day when the surf calms down, ensuring a better experience while respecting the current weather warnings."
         },
         "headline": "Estimate from the La Jolla gauge (3 mi): lowest daylight water 2.2 ft at 9:31 AM.",
         "indicators": {
@@ -2356,7 +2365,7 @@
             "daylight": false,
             "feet": 0.574
           },
-          "observed_offset_feet": 1.58,
+          "observed_offset_feet": 1.93,
           "range_feet": 3.85,
           "range_ratio": 0.72,
           "station_name": "La Jolla",
@@ -2366,7 +2375,7 @@
           "target_date": "2026-12-01",
           "tide_threshold_feet": 1.0,
           "window_surf": {
-            "wave_height_feet": 8.727,
+            "wave_height_feet": 8.858,
             "wave_period_seconds": 7.35
           },
           "window_weather": {
@@ -2382,10 +2391,10 @@
         "templated": {
           "basis": "Best estimate: tide times from the NOAA La Jolla gauge, {d:4.5} away, judged against the 1.0 ft tide guide reviewed for Dike Rock Tidepools. Surf and weather are forecast for this spot.",
           "bullets": [
-            "Surf 8.7 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
+            "Surf 8.9 ft at 7 s around 10:00 AM, above the 2.5 ft limit used at Dike Rock Tidepools.",
             "The lowest water is after dark (0.6 ft at 9:34 PM), 1.6 ft lower than the daylight low.",
             "Better days ahead: Thu Dec 3–Tue Dec 8 dip below 1.0 ft in daylight, lowest Tue 3:11 PM at -0.7 ft.",
-            "Water is running 1.6 ft above prediction; expect less exposed reef.",
+            "Water is running 1.9 ft above prediction; expect less exposed reef.",
             "Around 10:00 AM: {t:64}, gusts {w:36}, 15% rain, UV 2."
           ],
           "headline": "Estimate from the La Jolla gauge ({d:4.5}): lowest daylight water 2.2 ft at 9:31 AM."
@@ -2398,50 +2407,50 @@
               "url": "https://www.sideguysolutions.com/ocean-water-quality-today-la-jolla.html"
             }
           ],
-          "summary": "SideGuy Solutions reports on current water quality conditions in La Jolla, addressing whether the ocean is clean today. This information provides context for local marine environments, though it does not offer specific safety assessments or recommendations for tidepooling activities. Readers can consult the source for details on the reported status of the water. (source1)"
+          "summary": "The County of San Diego provides a beach water map for La Jolla, detailing spot-by-spot conditions across 16 postings. This resource includes information on the 72-hour rule that applies after rain events, offering current data on local water quality without determining safety for visitors. (source1)"
         }
       },
       "weather": {
-        "apparent_temperature_f": 53.4,
+        "apparent_temperature_f": 50.7,
         "forecast_date_local": "2026-12-01",
         "forecast_time_zone": "America/Los_Angeles",
-        "observed_at": "2026-12-01T22:45:00Z",
-        "precipitation_probability_max": 99.0,
-        "temperature_f": 62.0,
+        "observed_at": "2026-12-02T06:00:00Z",
+        "precipitation_probability_max": 100.0,
+        "temperature_f": 55.1,
         "temperature_high_f": 67.0,
-        "temperature_low_f": 53.7,
-        "weather_code": 61,
-        "wind_gusts_mph": 38.9,
-        "wind_speed_mph": 25.8
+        "temperature_low_f": 54.1,
+        "weather_code": 55,
+        "wind_gusts_mph": 20.4,
+        "wind_speed_mph": 12.0
       }
     }
   ],
-  "published_at": "2026-12-01T22:49:00Z",
-  "revision": "2026-12-01T22:49:00Z",
+  "published_at": "2026-12-02T06:01:14Z",
+  "revision": "2026-12-02T06:01:14Z",
   "schema_version": 4,
   "sources": [
     {
       "attribution": "Weather forecast data: Open-Meteo; see provider documentation for model attribution.",
       "provider": "Open-Meteo",
-      "retrieved_at": "2026-12-01T22:49:00Z",
+      "retrieved_at": "2026-12-02T06:01:14Z",
       "url": "https://open-meteo.com/en/docs"
     },
     {
       "attribution": "Tide predictions: NOAA Center for Operational Oceanographic Products and Services (CO-OPS).",
       "provider": "NOAA CO-OPS",
-      "retrieved_at": "2026-12-01T22:49:00Z",
+      "retrieved_at": "2026-12-02T06:01:14Z",
       "url": "https://tidesandcurrents.noaa.gov/"
     },
     {
       "attribution": "Hourly weather and marine (wave) forecasts for visit guidance: Open-Meteo.",
       "provider": "Open-Meteo",
-      "retrieved_at": "2026-12-01T22:49:00Z",
+      "retrieved_at": "2026-12-02T06:01:14Z",
       "url": "https://open-meteo.com/en/docs/marine-weather-api"
     },
     {
       "attribution": "Tide datums (great diurnal range): NOAA CO-OPS metadata API; the spring-tide indicator compares the day's range against it.",
       "provider": "NOAA CO-OPS",
-      "retrieved_at": "2026-12-01T22:49:00Z",
+      "retrieved_at": "2026-12-02T06:01:14Z",
       "url": "https://tidesandcurrents.noaa.gov/"
     }
   ]
